@@ -25,10 +25,10 @@
       "url": "https://github.com/aik2mlj/emailbook-rs/releases/tag/v0.4.0"
     },
     "mini-audicle": {
-      "version": "1.5.5.7",
-      "gitref": "refs/tags/chuck-1.5.5.7",
-      "revision": "8ac336a032398a709b556aa91ebf0720bb820b75",
-      "url": "https://github.com/ccrma/miniAudicle/releases/tag/chuck-1.5.5.7"
+      "version": "1.5.5.9",
+      "gitref": "refs/tags/chuck-1.5.5.9",
+      "revision": "69fdacda1eb133390b132778b3ef9c96594dd274",
+      "url": "https://github.com/ccrma/miniAudicle/releases/tag/chuck-1.5.5.9"
     },
     "otf-nasin-nanpa": {
       "version": "4.0.2",
