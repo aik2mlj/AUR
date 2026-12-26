@@ -29,15 +29,11 @@ package() {
 
     cd "${srcdir}/${_name}"
 
-    # Every binary looks for plugdata-resources.bin in its own directory.
-    # Upstream ships one copy plus hardlinks; install a single canonical copy
-    # next to the standalone and symlink every plugin bundle to it.
     local _res="${pkgdir}/usr/lib/${_name}/${_name}-resources.bin"
     install -Dm644 "Standalone/${_name}-resources.bin" "${_res}"
     install -Dm755 "Standalone/${_name}" "${pkgdir}/usr/lib/${_name}/${_name}"
 
-    # The standalone derives its directory from argv[0], so a bare `plugdata`
-    # found via PATH would look in $PWD. Exec it with an absolute path.
+    # Absolute argv[0], so plugdata finds resources.bin next to itself
     install -Dm755 /dev/stdin "${pkgdir}/usr/bin/${_name}" <<EOF
 #!/bin/sh
 exec /usr/lib/${_name}/${_name} "\$@"
@@ -49,6 +45,7 @@ EOF
     install -m755 CLAP/*.clap "${pkgdir}/usr/lib/clap/"
     touch "${pkgdir}/usr/lib/clap/${_name}-resources.bin"
 
+    # Share one resources.bin across all plugin formats
     find "${pkgdir}"/usr/lib/{lv2,vst3,clap} -name "${_name}-resources.bin" \
         -exec ln -srf "${_res}" {} \;
 }
