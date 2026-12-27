@@ -19,6 +19,7 @@ My collection of [Arch User Repository (AUR)](https://aur.archlinux.org/) packag
 | [plugdata-git](https://aur.archlinux.org/packages/plugdata-git)                         | Pure Data as a plugin                     | Git    |
 | [rave-vst](https://aur.archlinux.org/packages/rave-vst)                                 | Neural audio synthesis VST plugin         | Manual |
 | [sparta-plugins-bin](https://aur.archlinux.org/packages/sparta-plugins-bin)             | Spatial audio VST/LV2 plugins             | Binary |
+| [ttf-kinghwa-oldsong](https://aur.archlinux.org/packages/ttf-kinghwa-oldsong)           | KingHwa OldSong (京華老宋体) font         | Binary |
 
 ## Repository Structure
 
